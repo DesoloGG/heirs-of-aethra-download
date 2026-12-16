@@ -2,6 +2,8 @@
 
 # Heirs of Aethra
 
+**[▶ Play in your browser](https://desologg.github.io/heirs-of-aethra-download/)** (no download needed), or [download it for Windows](https://github.com/DesoloGG/heirs-of-aethra-download/releases/latest).
+
 A cozy fantasy game for Windows that mixes an idle game, Old School RuneScape and Civilization. It plays like an MMORPG, but offline: the other adventurers in town are bots with lives of their own. You play a family line instead of a single hero, from a burnt-out hamlet to a great capital over five eras.
 
 ![Emberreach, the starting hamlet](town.jpg)
