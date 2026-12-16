@@ -20,3 +20,7 @@ A cozy fantasy game for Windows that mixes an idle game, Old School RuneScape an
 This is an early test build of Era 1. When something breaks or feels off, click **Report a problem** in the game, press **Copy details**, and paste it into **#bug-reports** on our [Discord](https://discord.gg/p4Sa2FRAe8). We'll never ask you to send a zip or program file. Tell us what made you want to keep playing, and what made you want to stop.
 
 Enjoy your stay in Aethra.
+
+## Copyright
+
+© 2026 DesoloGG and the Heirs of Aethra team. All rights reserved. See [LICENSE](LICENSE). Screenshots, videos and streams of your play are welcome, but please don't re-upload or re-host the game.
