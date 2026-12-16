@@ -23,4 +23,4 @@ Enjoy your stay in Aethra.
 
 ## Copyright
 
-© 2026 DesoloGG and the Heirs of Aethra team. All rights reserved. See [LICENSE](LICENSE). Screenshots, videos and streams of your play are welcome, but please don't re-upload or re-host the game.
+© 2026 Desolo and the Heirs of Aethra team. All rights reserved. See [LICENSE](LICENSE). Screenshots, videos and streams of your play are welcome, but please don't re-upload or re-host the game.
