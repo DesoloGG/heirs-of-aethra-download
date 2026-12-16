@@ -15,6 +15,6 @@ A cozy fantasy game for Windows that mixes an idle game, Old School RuneScape an
 
 ## Help us test
 
-This is an early test build of Era 1. When something breaks or feels off, use **Report a problem** in the game's settings and send us the file it makes. Tell us what made you want to keep playing, and what made you want to stop.
+This is an early test build of Era 1. When something breaks or feels off, click **Report a problem** in the game, press **Copy details**, and paste it into **#bug-reports** on our [Discord](https://discord.gg/p4Sa2FRAe8). We'll never ask you to send a zip or program file. Tell us what made you want to keep playing, and what made you want to stop.
 
 Enjoy your stay in Aethra.
