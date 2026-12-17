@@ -10,3 +10,5 @@ LoreMaster's painted kit, matching `design/ui-skins/era2-oak-and-bronze.jpg`. Al
 | `plate.png` | Header plate with bronze leaf ornaments | 560 × 44 | 12 72 12 72 | The left and right insets keep the leaves from stretching. |
 
 Minimal's grain tile is shared: `../era1/grain.png`.
+
+**Darker pass (owners, December 2026):** like Era 1, the frame, tab, button and plate pieces are about 30% darker than the painted originals, which are kept in `art-src/ui/era2-original/`. Use panel colours as dark as Era 1's (#280) when this skin is wired up.
