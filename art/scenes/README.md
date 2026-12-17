@@ -1,0 +1,24 @@
+# Activity scene backgrounds
+
+1536 × 1024 paintings from ChatGPT, one per place. The game draws wisps, effects and loot on top (design doc, "Activity scenes").
+
+| File | Used for |
+| --- | --- |
+| river_shallows, pine_forest, oak_grove, wildflower_meadow, hunting_grounds | Gathering memories (ids match `data/memories.json`) |
+| greenhollow_fields, thornwood | Combat memories |
+| flooded_grove, overgrown_barrow | Dungeon rifts (ids match `data/rifts.json`) |
+| ember_hearth | Cooking |
+| workshops_fletching, workshops_tailoring, workshops_alchemy | The Workshops place, one scene per skill |
+| barter_ring | Bartering |
+
+Wisp spots: gatherers stand in the open lower third; fights put the two wisps facing each other in the middle of the open ground. The top right corner is kept calm for the pack counter.
+
+## Era 2
+
+| File | Used for |
+| --- | --- |
+| copper_mine, tin_seam, clay_bank, willow_bend | Era 2 gathering memories (ids match `data/memories.json`) |
+| forge, fields, kiln | Smithing, Farming and Pottery (the action's `place`) |
+| your_home, tavern | Construction at your home, and the tavern stall and Bartering (the action's `place`) |
+| deep_vein, counting_house, deepgrave_caves | Era 2 memories for milestone 2.2 |
+| the_choirloft | The Choirloft raid (`raids.json` → `scene`) |
