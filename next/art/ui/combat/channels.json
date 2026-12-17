@@ -1,0 +1,46 @@
+{
+ "bar_frame": {
+  "size": [
+   1553,
+   169
+  ],
+  "channelInsetPx": {
+   "left": 96,
+   "right": 95,
+   "top": 40,
+   "bottom": 67
+  },
+  "builtSize": [
+   776,
+   84
+  ],
+  "channelInsetPct": {
+   "left": 6.18,
+   "right": 6.12,
+   "top": 23.67,
+   "bottom": 39.64
+  }
+ },
+ "bar_frame_small": {
+  "size": [
+   1552,
+   89
+  ],
+  "channelInsetPx": {
+   "left": 78,
+   "right": 79,
+   "top": 20,
+   "bottom": 41
+  },
+  "builtSize": [
+   776,
+   44
+  ],
+  "channelInsetPct": {
+   "left": 5.03,
+   "right": 5.09,
+   "top": 22.47,
+   "bottom": 46.07
+  }
+ }
+}
