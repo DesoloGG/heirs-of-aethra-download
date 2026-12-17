@@ -1,0 +1,1 @@
+import{i as e}from"./index-XBRLROFl.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

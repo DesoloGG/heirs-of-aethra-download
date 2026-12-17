@@ -1,9 +1,14 @@
 // Service worker for the web version (#39). Keeps the game's code, art and music cached so it opens fast
 // and still opens without a connection. Each release gets its own cache; installing a new one clears the
 // old. version.json is never cached, so the update check always sees the newest release.
-const VERSION = "0.12.1";
-const CACHE = `heirs-of-aethra-${VERSION}`;
-const PRECACHE = ["./","./index.html","./assets/index-CsG1qZdl.js","./assets/dist-js-BLGxobin.js","./assets/dist-js-CltcPGcX.js","./assets/dist-js-N9IkOZBh.js","./assets/window-DACwpsbt.js","./assets/index-DForMDns.css"];
+const VERSION = "0.13.0";
+// The PTR (test server, #PTR) lives at <base>/next/ on the same site, with its own worker and caches, so
+// the live game and the PTR never clear each other's caches or serve each other's files.
+const IS_PTR = new URL(self.registration.scope).pathname.endsWith('/next/');
+const PREFIX = IS_PTR ? 'heirs-of-aethra-ptr-' : 'heirs-of-aethra-';
+const CACHE = `${PREFIX}${VERSION}`;
+const OWNS = (k) => (IS_PTR ? k.startsWith('heirs-of-aethra-ptr-') : k.startsWith('heirs-of-aethra-') && !k.startsWith('heirs-of-aethra-ptr-'));
+const PRECACHE = ["./","./index.html","./assets/index-XBRLROFl.js","./assets/dist-js-BR7wRjbC.js","./assets/dist-js-ClnHkJFL.js","./assets/dist-js-CwIvBMMY.js","./assets/dist-js-PKEg5J4y.js","./assets/window-aoYAzzVJ.js","./assets/index-BITevpQ6.css"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)));
@@ -13,7 +18,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('heirs-of-aethra-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => OWNS(k) && k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -24,6 +29,8 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.endsWith('/version.json')) return; // always from the network
+  // The live game's worker never touches the PTR's pages.
+  if (!IS_PTR && url.pathname.startsWith(new URL(self.registration.scope).pathname + 'next/')) return;
   // The page itself: network first, so a reload picks up a new release; the cache when offline.
   if (req.mode === 'navigate') {
     event.respondWith(

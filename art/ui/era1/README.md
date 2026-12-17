@@ -11,3 +11,5 @@ LoreMaster's painted kit, matching `design/ui-skins/era1-wood-and-stone.jpg`. Al
 | `grain.png` | The Minimal skin's faint panel texture | 128 × 128 | — | A seamless tile, used with `background-repeat`. |
 
 Point `src/ui/skins.css` at these (one line per piece). Anything missing falls back to the Minimal skin's look.
+
+**Darker pass (owners, December 2026):** the frame, tab, button and plate pieces are about 30% darker and a little less saturated than the painted originals, which are kept in `art-src/ui/era1-original/`. `grain.png` is unchanged.
