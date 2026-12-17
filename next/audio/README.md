@@ -1,0 +1,38 @@
+# Audio (Era 1)
+
+Made with Suno on a paid (Pro) plan on 2026-12-15, so it can be used commercially. Disclose it as AI-generated on store pages.
+
+## Music (`music/`)
+
+Two versions of each track. The owners will pick one of each by ear; until then, play version `a`.
+
+| Files | Where it plays | Length |
+| --- | --- | --- |
+| town_a, town_b | Town view (main theme, "Emberreach") | 2:00, 2:08 |
+| gathering_a, gathering_b | Gathering and crafting scenes ("Golden Memories") | 2:57, 3:03 |
+| combat_a, combat_b | Combat memories ("Thornwood") | 1:53, 1:30 |
+| rift_a, rift_b | Dungeon rifts ("Echoes Before the Ashfall") | 3:03, 2:38 |
+| boss_a, boss_b | Every boss fight that has no theme of its own: Vesk, the Mire Mother, the Barrow King ("Boss of the Old World") | 2:50, 3:04 |
+| raid_grubnash_a, raid_grubnash_b | Warchief Grubnash's own theme, for the Warchief's Vault raid ("The Warchief's Vault"). Each era's big villain gets a unique theme like this. | 2:02, 1:44 |
+
+## Stingers (`sfx/`)
+
+level_up (4.5 s), rare_drop (6.4 s), boss_kill (6.4 s), celebration (2.8 s, weddings and births). Dip the music while they play.
+
+## Ambience loops (`ambience/`), about 21 s each
+
+hearth_fire (town and cooking), river (fishing), forest_wind (woodcutting, foraging, hunting), village (town). Loop with a short crossfade in case the seam isn't perfect.
+
+# Audio (Era 2)
+
+Made with Suno on the same paid (Pro) plan on 2026-12-16. One version of each, so there's no `_b` file yet. The other version of each is still in the owners' Suno library if they'd rather swap it.
+
+| File | Where it plays | Length |
+| --- | --- | --- |
+| music/town_era2_a | Town view once the world is in Era 2 ("Bronze Bell Village") | 1:40 |
+| music/gathering_era2_a | Gathering and crafting scenes in Era 2 places: mines, forge, fields, kiln ("Forge and Field") | 1:49 |
+| music/combat_deepgrave_a | Combat in the Deepgrave Caves, milestone 2.2 ("Deepgrave") | 2:13 |
+| music/raid_cantor_vane_a | Cantor Ilsabet Vane's raid theme, the Choirloft, milestone 2.3 ("The Cantor's Song") | 2:31 |
+| ambience/forge | Smithing at the forge, about 21 s loop | 0:21 |
+| ambience/mine | Copper Hollow, the Tin Seam and the Deep Vein, about 20 s loop | 0:20 |
+| sfx/bronze_bell | The Bronze Bell arrival event (plays once, dip the music) | 0:05 |
