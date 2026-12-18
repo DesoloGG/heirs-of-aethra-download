@@ -1,6 +1,8 @@
 # Activity scene backgrounds
 
-1536 × 1024 paintings from ChatGPT, one per place. The game draws wisps, effects and loot on top (design doc, "Activity scenes").
+Paintings from ChatGPT, one per place. The game draws wisps, effects and loot on top (design doc, "Activity scenes").
+
+Size: 1536 × 1024 (3:2) for older scenes, 2048 × 1024 (2:1) for wide ones; see "Wide scenes" below.
 
 | File | Used for |
 | --- | --- |
@@ -28,3 +30,5 @@ Wisp spots: gatherers stand in the open lower third; fights put the two wisps fa
 ## Wide scenes (owners, December 2026)
 
 Scenes are being widened to 2048×1024 (2:1). The original 1536×1024 painting sits untouched in the middle (x 256 to 1792): that's the **safe area** every wisp, target and zone is placed in. The 256 px on each side is new scenery, shown on wide panels and trimmed on narrow ones. Widened so far (pilot): pine_forest, river_shallows, flooded_grove. All new scenes are painted wide from the start.
+
+How the game uses them (#666): the picture covers the whole scene panel, anchored low (`object-position: 50% 70%`), so on very wide or very short panels the sky trims first. Everything the game places on a scene is positioned relative to the safe area and goes through the same cover fit as the picture, so a widened scene needs no code change: replace the old file with the wide one under the same name. The game reads each picture's shape when it loads; a scene that is still 1536 × 1024 is its own safe area.
