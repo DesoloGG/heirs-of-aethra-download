@@ -1,0 +1,1 @@
+import{a as e}from"./index-Glecw0Do.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
