@@ -23,3 +23,8 @@ Wisp spots: gatherers stand in the open lower third; fights put the two wisps fa
 | your_home, tavern | Construction at your home, and the tavern stall and Bartering (the action's `place`) |
 | deep_vein, counting_house, deepgrave_caves | Era 2 memories for milestone 2.2 |
 | the_choirloft | The Choirloft raid (`raids.json` → `scene`) |
+
+
+## Wide scenes (owners, December 2026)
+
+Scenes are being widened to 2048×1024 (2:1). The original 1536×1024 painting sits untouched in the middle (x 256 to 1792): that's the **safe area** every wisp, target and zone is placed in. The 256 px on each side is new scenery, shown on wide panels and trimmed on narrow ones. Widened so far (pilot): pine_forest, river_shallows, flooded_grove. All new scenes are painted wide from the start.
