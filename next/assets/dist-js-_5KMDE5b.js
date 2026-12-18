@@ -1,1 +1,0 @@
-import{a as e}from"./index-dvtP3ljw.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
