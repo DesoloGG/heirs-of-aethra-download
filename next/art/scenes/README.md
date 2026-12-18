@@ -10,6 +10,7 @@
 | ember_hearth | Cooking |
 | workshops_fletching, workshops_tailoring, workshops_alchemy | The Workshops place, one scene per skill |
 | barter_ring | Bartering |
+| guild_lodge | The Guild hall: the lodge with the fire pit; wisps sit around the fire in the open lower half (design doc, "The Guild hall: the lodge") |
 
 Wisp spots: gatherers stand in the open lower third; fights put the two wisps facing each other in the middle of the open ground. The top right corner is kept calm for the pack counter.
 
