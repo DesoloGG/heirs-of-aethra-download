@@ -4,7 +4,7 @@
 
 | File | Used for |
 | --- | --- |
-| river_shallows, pine_forest, oak_grove, wildflower_meadow, hunting_grounds | Gathering memories (ids match `data/memories.json`) |
+| river_shallows, pine_forest, wildflower_meadow, hunting_grounds | Gathering memories (ids match `data/memories.json`). `oak_grove` is kept for the Old Forest's oak row in the Info window (#299, #297). |
 | greenhollow_fields, thornwood | Combat memories |
 | flooded_grove, overgrown_barrow | Dungeon rifts (ids match `data/rifts.json`) |
 | ember_hearth | Cooking |
