@@ -1,0 +1,1 @@
+import{a as e}from"./index-DTk1_Age.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
