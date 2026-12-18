@@ -1,1 +1,0 @@
-import{a as e}from"./index-BmCbB4-I.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
