@@ -1,0 +1,1 @@
+import{a as e}from"./index-Dp3WL23K.js";async function t(t={}){return typeof t==`object`&&Object.freeze(t),await e(`plugin:dialog|save`,{options:t})}export{t as save};
