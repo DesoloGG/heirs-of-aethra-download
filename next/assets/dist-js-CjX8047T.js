@@ -1,0 +1,1 @@
+import{a as e}from"./index-CXO7rpHz.js";async function t(t={}){return typeof t==`object`&&Object.freeze(t),await e(`plugin:dialog|save`,{options:t})}export{t as save};
