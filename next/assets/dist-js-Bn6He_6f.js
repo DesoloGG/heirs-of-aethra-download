@@ -1,1 +1,0 @@
-import{a as e}from"./index-DHW5eT-U.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
