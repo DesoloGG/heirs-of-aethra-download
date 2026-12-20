@@ -1,1 +1,0 @@
-import{a as e}from"./index-CU2Yn9nn.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
