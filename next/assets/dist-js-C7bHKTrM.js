@@ -1,0 +1,1 @@
+import{a as e}from"./index-BToLrmlE.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
