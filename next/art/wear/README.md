@@ -13,3 +13,13 @@ Picture of the result: `design/trade-outfits/worn.png`. How they sit on the wisp
 | herbalist_hat, provisioner_hat | -18 | -46 + hy | 36 | **in front of** the head, sitting above it |
 
 `hy` moves the hat with the head: -3 for elves, 5 for dwarves and Kindlefolk, 0 for the rest. Ears and horns hide under a hat. Children scale with the wisp.
+
+## First-win looks (#972)
+
+One piece each, worn in place of the outfit's own hat or coat. Looks only. Picture: `design/skilling-bosses/first-win-looks.png`, checked on all six peoples.
+
+| File | Replaces | Place |
+| --- | --- | --- |
+| `moonlit_hat` | herbalist_hat | the same, **in front of** the head |
+| `scaled_cloak` | provisioner_coat | the same |
+| `antlered_cap` | trapper_hat | **behind** the head, but left -20, top -38 + hy, width 40, because of its antlers |
