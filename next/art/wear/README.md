@@ -1,6 +1,6 @@
 # Outfits your wisp wears while it works
 
-One hat and one coat for each trade, painted for #904, and three first-win looks for #972. 160 x 160, see-through, seen from the front. Shown only in activity scenes, for the skill being done. Looks only.
+One hat and one coat for each trade, painted for #904 (the Smith's and Peddler's for Era 2 on 20 December 2026), and three first-win looks for #972. 160 x 160, see-through, seen from the front. Shown only in activity scenes, for the skill being done. Looks only.
 
 **The wisp's head sits inside the hat (owners, 20 December 2026).** Every hat is two pictures of the same size in the same place: `<hat>.webp` behind the head, with its lining showing, and `<hat>_front.webp` over the head, with the opening cut out. Lists and cards use `<hat>.webp` on its own.
 
@@ -17,6 +17,9 @@ Picture of the result: `design/trade-outfits/hats-worn.jpg`. Places are in `src/
 | `herbalist_hat` | -18 | -39.5 + hy | 36 |
 | `provisioner_hat` | -18 | -41 + hy | 36 |
 | `moonlit_hat` (replaces herbalist_hat) | -18 | -42 + hy | 36 |
+| `smith_hat` (Era 2) | -18 | -37 + hy | 36 |
+| `peddler_hat` (Era 2) | -19 | -40 + hy | 38 |
+| `<trade>_hat_bronze` (Era 2 skins of the four Era 1 trades) | as that trade's hat | | |
 
 - Coats fade out from 55% down: `mask: linear-gradient(#000 55%, transparent)`.
 - `hy` moves the hat with the head: -3.5 for elves, 5.5 for dwarves, 5 for Kindlefolk, 0 for the rest.
@@ -24,3 +27,5 @@ Picture of the result: `design/trade-outfits/hats-worn.jpg`. Places are in `src/
 - Ears and horns hide under a hat. Children scale with the wisp.
 
 A new hat needs its inside painted, seen a little from below, so it can be cut the same way.
+
+**Era 2 skins (owners, 20 December 2026):** `woodwright_hat_bronze`, `woodwright_coat_bronze`, `herbalist_…`, `provisioner_…`, `trapper_…`, each hat with its `_front`. They're looks for the outfit (design doc → Choosing your outfit's look), placed like the Era 1 piece of the same trade. Each later era adds one hat and coat per trade.
