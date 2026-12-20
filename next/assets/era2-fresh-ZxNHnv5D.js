@@ -1523,6 +1523,7 @@ var e=`{
     "flint": 40,
     "copper_ore": 20,
     "tin_ore": 20,
+    "charcoal": 20,
     "onion_seed": 10,
     "flax_seed": 6
   },
