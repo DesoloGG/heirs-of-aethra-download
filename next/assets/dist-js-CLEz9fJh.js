@@ -1,1 +1,0 @@
-import{a as e}from"./index-gcpCFD6S.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
