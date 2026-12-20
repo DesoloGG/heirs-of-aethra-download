@@ -50,6 +50,21 @@ var e=`{
         "stage": 0,
         "fill": 0,
         "charges": 150
+      },
+      "herbalist": {
+        "stage": 0,
+        "fill": 0,
+        "charges": 150
+      },
+      "provisioner": {
+        "stage": 0,
+        "fill": 0,
+        "charges": 150
+      },
+      "trapper": {
+        "stage": 0,
+        "fill": 0,
+        "charges": 150
       }
     }
   },
@@ -1530,7 +1545,10 @@ var e=`{
     "raw_meat": 15000,
     "memory_remnants": 140000,
     "rift_charm": 100,
-    "cooked_trout": 500
+    "cooked_trout": 500,
+    "dusk_lantern": 200,
+    "great_lure": 200,
+    "quiet_wraps": 200
   },
   "equipment": {},
   "toolBelt": {
