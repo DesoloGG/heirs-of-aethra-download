@@ -1,1 +1,1 @@
-{"version":"0.18.2","note":"Daggers now stab in fights: both blades point at the enemy and jab in, one then the other, instead of swinging over your head."}
+{"version":"0.16.1","hotfix":true,"note":"Fixed: turning the music off could be undone a moment later, if you did it just as a new song started. It now stays off."}
