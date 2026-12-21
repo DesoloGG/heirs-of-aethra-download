@@ -1,1 +1,1 @@
-{"version":"0.16.1","hotfix":true,"note":"Fixed: turning the music off could be undone a moment later, if you did it just as a new song started. It now stays off."}
+{"version":"0.18.3","hotfix":true,"note":"Fixed: the last update put everyone back on an older version of the game. This brings back everything from 0.18.2."}
