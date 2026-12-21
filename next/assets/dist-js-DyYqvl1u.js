@@ -1,0 +1,1 @@
+import{a as e}from"./index-B9X4irom.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
