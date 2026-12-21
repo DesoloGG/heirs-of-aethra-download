@@ -13,6 +13,7 @@ Size: 1536 × 1024 (3:2) for older scenes, 2048 × 1024 (2:1) for wide ones; see
 | workshops_fletching, workshops_tailoring, workshops_alchemy | The Workshops place, one scene per skill |
 | barter_ring | Bartering |
 | first_three | The Hall of Remembrance's corner (#770, #772, #774): the First Loremaster's lectern, Moon's Field Lantern and the First Artificer's workbench. 1774 x 887 (2:1), never cropped or tinted; it never changes with the era |
+| guild_yard | The training dummy's yard behind the hall (`design/training-yard/README.md`), 2:1 |
 | guild_lodge | The Guild hall: the lodge with the fire pit; wisps sit around the fire in the open lower half (design doc, "The Guild hall: the lodge") |
 
 Wisp spots: gatherers stand in the open lower third; fights put the two wisps facing each other in the middle of the open ground. The top right corner is kept calm for the pack counter.
