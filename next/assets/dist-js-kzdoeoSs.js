@@ -1,0 +1,1 @@
+import{a as e}from"./index-BIsrf69X.js";async function t(t={}){return typeof t==`object`&&Object.freeze(t),await e(`plugin:dialog|save`,{options:t})}export{t as save};
