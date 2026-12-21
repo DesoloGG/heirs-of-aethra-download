@@ -1,1 +1,0 @@
-import{a as e}from"./index-COLShgXx.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
