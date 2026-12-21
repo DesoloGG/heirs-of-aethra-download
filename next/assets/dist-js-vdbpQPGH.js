@@ -1,0 +1,1 @@
+import{a as e}from"./index-BMJTUU95.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
