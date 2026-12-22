@@ -1,1 +1,0 @@
-import{a as e}from"./index-CGE7Pobx.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
