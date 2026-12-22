@@ -26,6 +26,10 @@ Picture of the result: `design/trade-outfits/hats-worn.jpg`. Places are in `src/
 - The front has a small shadow on the head: `filter: drop-shadow(0 .8px .7px rgba(20,10,0,.5))`.
 - Ears and horns hide under a hat. Children scale with the wisp.
 
+**Guild cloaks in fights (21 December 2026):** `side/`, seen from the side and fitted to the wisp: `cloak_1` to `cloak_3` (Novice, Initiate, Adept) and `shawl`, each `_up` and `_down`, with `_body` (where the wisp shows) and `_wool` (what takes the dye). How to draw them: `design/cloaks/README.md`. The two front views below are now only pictures for lists and cards.
+
+**The Era 1 story's two looks (21 December 2026):** `her_shawl` (Chapter 3) and `guild_cloak` (Adept). Placed like every other coat. The cloak's patch is blank: lay the Guild rank's animal on it (design doc, Guild ranks).
+
 A new hat needs its inside painted, seen a little from below, so it can be cut the same way.
 
 **Era 2 skins (owners, 20 December 2026):** `woodwright_hat_bronze`, `woodwright_coat_bronze`, `herbalist_…`, `provisioner_…`, `trapper_…`, each hat with its `_front`. They're looks for the outfit (design doc → Choosing your outfit's look), placed like the Era 1 piece of the same trade. Each later era adds one hat and coat per trade.
