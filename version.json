@@ -1,1 +1,1 @@
-{"version":"0.19.5","note":"Crafting is much easier, and there's a place to practise fights."}
+{"version":"0.19.6","hotfix":true,"note":"Fixed: scrapping your first helmet could leave you stuck in Chapter 1. If it happened to you, Haldren has a spare."}
