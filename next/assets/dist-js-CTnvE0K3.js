@@ -1,1 +1,0 @@
-import{a as e}from"./index-ClGn4W-l.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
