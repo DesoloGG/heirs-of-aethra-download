@@ -1,0 +1,1 @@
+import{i as e}from"./index-DYtVTILG.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
