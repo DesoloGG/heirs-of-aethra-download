@@ -1,0 +1,1 @@
+import{a as e}from"./index-CK5dtiTv.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
