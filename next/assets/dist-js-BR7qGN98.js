@@ -1,1 +1,0 @@
-import{a as e}from"./index-Bre1tn_k.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
