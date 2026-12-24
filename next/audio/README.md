@@ -36,6 +36,15 @@ Made by AI: in the owner's ChatGPT with its sound generation, on 24 December 202
 | burst_*, bloom_* | Your Burst, by weapon; burst_full goes under a full 10 |
 | call_tank, _healer, _artisan, _ranged, _melee, _rise | Your ancestors: new mixes, over the FluidR3 ones |
 
+## Voices (`sfx/`), for 0.20.3 (#1971, #1984)
+
+Made by AI: with Kokoro (hexgrad, Apache License 2.0), mixed by LoreMaster. Masters: `design/ancestors/ae-mor-ae/`.
+
+| Files | What |
+| --- | --- |
+| quiet_goodbye | The goodbye, with the ancestors' voices in it |
+| hello_woman_*, hello_man_* | A hello when you click somebody in the hall or the town: friend (people you're close to), bright (by day), calm (in the evening) |
+
 # Audio (Era 2)
 
 Made with Suno on the same paid (Pro) plan on 2026-12-16. One version of each, so there's no `_b` file yet. The other version of each is still in the owners' Suno library if they'd rather swap it.
