@@ -33,3 +33,5 @@ Picture of the result: `design/trade-outfits/hats-worn.jpg`. Places are in `src/
 A new hat needs its inside painted, seen a little from below, so it can be cut the same way.
 
 **Era 2 skins (owners, 20 December 2026):** `woodwright_hat_bronze`, `woodwright_coat_bronze`, `herbalist_…`, `provisioner_…`, `trapper_…`, each hat with its `_front`. They're looks for the outfit (design doc → Choosing your outfit's look), placed like the Era 1 piece of the same trade. Each later era adds one hat and coat per trade.
+
+**The Choir-Greys (22 December 2026):** `<trade>_hat_choir`, `<trade>_hat_choir_front` and `<trade>_coat_choir` for all six trades, the Choirloft's looks for the Artisan. Placed like that trade's other pieces, but the coat keeps its hem, where the bells are: `mask: linear-gradient(#000 90%, transparent)`. Rules: `design/era2/finishing.md`.

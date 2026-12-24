@@ -27,6 +27,7 @@ Wisp spots: gatherers stand in the open lower third; fights put the two wisps fa
 | your_home, tavern | Construction at your home, and the tavern stall and Bartering (the action's `place`) |
 | deep_vein, counting_house, deepgrave_caves | Era 2 memories for milestone 2.2 |
 | the_choirloft | The Choirloft raid (`raids.json` → `scene`) |
+| story_stoneheart, story_grandmothers_garden, story_two_lights | Era 2's story, 14.3 and 14.4: shown whole at the top of the quest's card, 3:2 (`design/era2/finishing.md`) |
 
 
 ## Wide scenes (owners, December 2026)

@@ -23,6 +23,19 @@ level_up (4.5 s), rare_drop (6.4 s), boss_kill (6.4 s), celebration (2.8 s, wedd
 
 hearth_fire (town and cooking), river (fishing), forest_wind (woodcutting, foraging, hunting), village (town). Loop with a short crossfade in case the seam isn't perfect.
 
+## A fight's own sounds (`sfx/`), for 0.20.0 (#1919)
+
+Made by AI: in the owner's ChatGPT with its sound generation, on 24 December 2026, then mixed and timed by LoreMaster. Store pages must say so, like the art and music. Masters: `art-src/sound/`; who hears what, and when: `design/fight-sounds/README.md`.
+
+| Files | What |
+| --- | --- |
+| dodge, interrupt, pin, ward, cleanse, block | Your answers |
+| perfect | The golden note, on top of a perfect answer |
+| taunt, taunt_short | Taunt: with the horn, or fists only |
+| ring_red | The red ring opens |
+| burst_*, bloom_* | Your Burst, by weapon; burst_full goes under a full 10 |
+| call_tank, _healer, _artisan, _ranged, _melee, _rise | Your ancestors: new mixes, over the FluidR3 ones |
+
 # Audio (Era 2)
 
 Made with Suno on the same paid (Pro) plan on 2026-12-16. One version of each, so there's no `_b` file yet. The other version of each is still in the owners' Suno library if they'd rather swap it.
