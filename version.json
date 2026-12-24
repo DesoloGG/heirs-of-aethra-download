@@ -1,1 +1,1 @@
-{"version":"0.20.0","note":"🎄 **Merry Christmas from all of us in Emberreach!** This is our present to you: **the biggest update we've ever made.**"}
+{"version":"0.20.1","hotfix":true,"note":"Fixed: flowers, leaves and vines in fights were cut off in a straight line, and pop-up windows didn't fill their frames."}
