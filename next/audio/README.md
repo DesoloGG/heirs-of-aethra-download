@@ -59,3 +59,17 @@ Made with Suno on the same paid (Pro) plan on 2026-12-16. One version of each, s
 | ambience/forge | Smithing at the forge, about 21 s loop | 0:21 |
 | ambience/mine | Copper Hollow, the Tin Seam and the Deep Vein, about 20 s loop | 0:20 |
 | sfx/bronze_bell | The Bronze Bell arrival event (plays once, dip the music) | 0:05 |
+
+## Era 2's own sounds (`sfx/`), for 0.21.0 (#2057)
+
+Made by AI: in the owner's ChatGPT with its sound generation, on 24 December 2026, then mixed and timed by LoreMaster. Store pages must say so. Masters: `art-src/sound/era2/`; when each plays, and how loud: `design/era2/art-and-sound.md`.
+
+| Files | What |
+| --- | --- |
+| burst_sword | A sword's Burst |
+| bench_a, bench_b, bench_c | The Artisan's strike at the bench: never the same one twice in a row |
+| patch_up, serve, like_new, everybody_eats | The Artisan's two buttons, plain and big |
+| crate_open, crate_surprise | A crate opens, and there's something extra in the bottom |
+| joining, kindling | The two family moments at the Hearth |
+
+A test (`src/ui/everySound2057.test.ts`) fails when a file here is never played, or a sound is asked for that isn't here.
