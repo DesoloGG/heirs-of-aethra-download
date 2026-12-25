@@ -1,0 +1,1 @@
+import{a as e}from"./index-DVG79il1.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
