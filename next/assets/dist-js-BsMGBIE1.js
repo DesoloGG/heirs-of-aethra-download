@@ -1,1 +1,0 @@
-import{a as e}from"./index-CaM7-9_x.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
