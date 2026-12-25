@@ -22,8 +22,10 @@ Wisp spots: gatherers stand in the open lower third; fights put the two wisps fa
 
 | File | Used for |
 | --- | --- |
-| copper_mine, tin_seam, clay_bank, willow_bend | Era 2 gathering memories (ids match `data/memories.json`) |
+| copper_mine, willow_bend | Era 2 gathering memories (ids match `data/memories.json`) |
+| tin_seam, clay_bank | Copper Hollow while you seek tin or clay (`scene` in `data/nodes.json`, #2140) |
 | forge, fields, kiln | Smithing, Farming and Pottery (the action's `place`) |
+| lumberyard | Oak Furniture and Timber Frames (the action's `place`), 2:1. Where people stand: `spots` in `data/places.json` (#2143) |
 | your_home, tavern | Construction at your home, and the tavern stall and Bartering (the action's `place`) |
 | deep_vein, counting_house, deepgrave_caves | Era 2 memories for milestone 2.2 |
 | the_choirloft | The Choirloft raid (`raids.json` → `scene`) |
