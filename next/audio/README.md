@@ -42,7 +42,7 @@ Made by AI: with Kokoro (hexgrad, Apache License 2.0), mixed by LoreMaster. Mast
 
 | Files | What |
 | --- | --- |
-| call_rise, call_quick | Your ancestors strike as one: their war cry over the scene's own sounds, on the blast and on the beam (#1989) |
+| call_rise, call_quick | Your ancestors strike as one. Quick: "uh-MO-reh" on the beam. Full: the organ, "We are with you" and the beams, then the hit, 4.40 s in (#2137, over the war cry of #1989) |
 | quiet_goodbye | The goodbye, with the ancestors' voices in it |
 | hello_woman_*, hello_man_* | A hello when you click somebody in the hall or the town: friend (people you're close to), bright (by day), calm (in the evening) |
 
