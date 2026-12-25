@@ -34,7 +34,17 @@ Made by AI: in the owner's ChatGPT with its sound generation, on 24 December 202
 | taunt, taunt_short | Taunt: with the horn, or fists only |
 | ring_red | The red ring opens |
 | burst_*, bloom_* | Your Burst, by weapon; burst_full goes under a full 10 |
-| call_tank, _healer, _artisan, _ranged, _melee, _rise | Your ancestors: new mixes, over the FluidR3 ones |
+| call_tank, _healer, _artisan, _ranged, _melee | Your ancestors: new mixes, over the FluidR3 ones |
+
+## Voices (`sfx/`), for 0.20.3 (#1971, #1984, #1989)
+
+Made by AI: with Kokoro (hexgrad, Apache License 2.0), mixed by LoreMaster. Masters: `design/ancestors/ae-mor-ae/`.
+
+| Files | What |
+| --- | --- |
+| call_rise, call_quick | Your ancestors strike as one: their war cry over the scene's own sounds, on the blast and on the beam (#1989) |
+| quiet_goodbye | The goodbye, with the ancestors' voices in it |
+| hello_woman_*, hello_man_* | A hello when you click somebody in the hall or the town: friend (people you're close to), bright (by day), calm (in the evening) |
 
 # Audio (Era 2)
 
