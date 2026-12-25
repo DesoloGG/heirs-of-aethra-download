@@ -42,7 +42,7 @@ Made by AI: with Kokoro (hexgrad, Apache License 2.0), mixed by LoreMaster. Mast
 
 | Files | What |
 | --- | --- |
-| call_rise, call_quick | Your ancestors strike as one: their war cry over the scene's own sounds, on the blast and on the beam (#1989) |
+| call_rise, call_quick | Your ancestors strike as one. Quick: "uh-MO-reh" on the beam. Full: the organ, "We are with you" and the beams, then the hit, 4.40 s in (#2137, over the war cry of #1989) |
 | quiet_goodbye | The goodbye, with the ancestors' voices in it |
 | hello_woman_*, hello_man_* | A hello when you click somebody in the hall or the town: friend (people you're close to), bright (by day), calm (in the evening) |
 
@@ -59,3 +59,17 @@ Made with Suno on the same paid (Pro) plan on 2026-12-16. One version of each, s
 | ambience/forge | Smithing at the forge, about 21 s loop | 0:21 |
 | ambience/mine | Copper Hollow, the Tin Seam and the Deep Vein, about 20 s loop | 0:20 |
 | sfx/bronze_bell | The Bronze Bell arrival event (plays once, dip the music) | 0:05 |
+
+## Era 2's own sounds (`sfx/`), for 0.21.0 (#2057)
+
+Made by AI: in the owner's ChatGPT with its sound generation, on 24 December 2026, then mixed and timed by LoreMaster. Store pages must say so. Masters: `art-src/sound/era2/`; when each plays, and how loud: `design/era2/art-and-sound.md`.
+
+| Files | What |
+| --- | --- |
+| burst_sword | A sword's Burst |
+| bench_a, bench_b, bench_c | The Artisan's strike at the bench: never the same one twice in a row |
+| patch_up, serve, like_new, everybody_eats | The Artisan's two buttons, plain and big |
+| crate_open, crate_surprise | A crate opens, and there's something extra in the bottom |
+| joining, kindling | The two family moments at the Hearth |
+
+A test (`src/ui/everySound2057.test.ts`) fails when a file here is never played, or a sound is asked for that isn't here.
