@@ -1,1 +1,1 @@
-{"version":"0.21.0","note":"🔔 The Bronze Age is here. Finish Chapter 7 and your town's research, and there'll be a caravan at the gate with something heavy on the las…"}
+{"version":"0.21.1","hotfix":true,"note":"Fixed: the quest at the top of the screen could leave the story for another quest, and a finished plan could look stuck on its first job."}
