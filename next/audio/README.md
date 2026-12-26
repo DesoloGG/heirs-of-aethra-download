@@ -72,4 +72,15 @@ Made by AI: in the owner's ChatGPT with its sound generation, on 24 December 202
 | crate_open, crate_surprise | A crate opens, and there's something extra in the bottom |
 | joining, kindling | The two family moments at the Hearth |
 
+## Places you search (`sfx/`), from Her Chest (#2243)
+
+| Files | What |
+| --- | --- |
+| chest_creak | The lid opens |
+| cloth_lift, pot_lift | Something is lifted out |
+| cloth_press | You press where nothing is |
+| stone_hum_loop (`.ogg`, so it loops without a gap) | The hidden stone hums, louder the nearer your light is |
+
+Which place plays what is in `data/searches.json`. They came with the design (`design/story/her-chest/sound/`).
+
 A test (`src/ui/everySound2057.test.ts`) fails when a file here is never played, or a sound is asked for that isn't here.
