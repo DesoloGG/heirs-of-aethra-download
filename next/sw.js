@@ -1,14 +1,14 @@
 // Service worker for the web version (#39). Keeps the game's code, art and music cached so it opens fast
 // and still opens without a connection. Each release gets its own cache; installing a new one clears the
 // old. version.json is never cached, so the update check always sees the newest release.
-const VERSION = "0.21.3-ptr-039917c";
+const VERSION = "0.21.3-ptr-7ace1a5";
 // The PTR (test server, #PTR) lives at <base>/next/ on the same site, with its own worker and caches, so
 // the live game and the PTR never clear each other's caches or serve each other's files.
 const IS_PTR = new URL(self.registration.scope).pathname.endsWith('/next/');
 const PREFIX = IS_PTR ? 'heirs-of-aethra-ptr-' : 'heirs-of-aethra-';
 const CACHE = `${PREFIX}${VERSION}`;
 const OWNS = (k) => (IS_PTR ? k.startsWith('heirs-of-aethra-ptr-') : k.startsWith('heirs-of-aethra-') && !k.startsWith('heirs-of-aethra-ptr-'));
-const PRECACHE = ["./","./index.html","./assets/index-BS5gzlHK.js","./assets/debugMenu-ogL-xvaR.js","./assets/dist-js-B_nBvawX.js","./assets/dist-js-D5QYYw3Z.js","./assets/dist-js-EZxgMFru.js","./assets/dist-js-qECRiaFQ.js","./assets/era1-hearthwork-test-i_0jWg76.js","./assets/era2-max-test-DG4qwxXy.js","./assets/era2-old-mines-test-C-7zfZ9Z.js","./assets/window-yG79yPFU.js","./assets/index-C8lk4INv.css"];
+const PRECACHE = ["./","./index.html","./assets/index-CduggqGK.js","./assets/debugMenu-CeIf7t9N.js","./assets/dist-js-BgMQrWTR.js","./assets/dist-js-CSgJgrm_.js","./assets/dist-js-DHsvX6Jv.js","./assets/dist-js-DON5i_DA.js","./assets/era1-hearthwork-test-i_0jWg76.js","./assets/era2-max-test-DG4qwxXy.js","./assets/era2-old-mines-test-C-7zfZ9Z.js","./assets/window-D18Q1W9Z.js","./assets/index-Bn37axQS.css"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)));
