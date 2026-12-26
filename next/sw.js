@@ -1,17 +1,24 @@
 // Service worker for the web version (#39). Keeps the game's code, art and music cached so it opens fast
 // and still opens without a connection. Each release gets its own cache; installing a new one clears the
 // old. version.json is never cached, so the update check always sees the newest release.
-const VERSION = "0.21.3-ptr-454ce03";
+const VERSION = "0.21.3-ptr-48035c1";
 // The PTR (test server, #PTR) lives at <base>/next/ on the same site, with its own worker and caches, so
 // the live game and the PTR never clear each other's caches or serve each other's files.
 const IS_PTR = new URL(self.registration.scope).pathname.endsWith('/next/');
 const PREFIX = IS_PTR ? 'heirs-of-aethra-ptr-' : 'heirs-of-aethra-';
 const CACHE = `${PREFIX}${VERSION}`;
 const OWNS = (k) => (IS_PTR ? k.startsWith('heirs-of-aethra-ptr-') : k.startsWith('heirs-of-aethra-') && !k.startsWith('heirs-of-aethra-ptr-'));
-const PRECACHE = ["./","./index.html","./assets/index-Dj9tfY9b.js","./assets/debugMenu-CZ6t7c-z.js","./assets/dist-js-CfgrW_kV.js","./assets/dist-js-DKW3xZD4.js","./assets/dist-js-kzC9W5Z1.js","./assets/dist-js-pN40-kc6.js","./assets/era1-hearthwork-test-i_0jWg76.js","./assets/era2-max-test-DG4qwxXy.js","./assets/era2-old-mines-test-C-7zfZ9Z.js","./assets/window-BGS0eqBH.js","./assets/index-DhWNhtCR.css"];
+const PRECACHE = ["./","./index.html","./assets/index-fTwdgeLf.js","./assets/debugMenu-DZPcyY2J.js","./assets/dist-js-B4vV_RXI.js","./assets/dist-js-BAMVlIKf.js","./assets/dist-js-CmmD0mG3.js","./assets/dist-js-D7uJSOVA.js","./assets/era1-hearthwork-test-i_0jWg76.js","./assets/era2-max-test-DG4qwxXy.js","./assets/era2-old-mines-test-C-7zfZ9Z.js","./assets/window-DsP1W7xL.js","./assets/index-CxwybC6P.css"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)));
+});
+
+// A new worker waits while pages of the old release are open. A page of this very release asks it to start at once: until
+// it does, changed pictures and sounds would still come from the old cache.
+self.addEventListener('message', (event) => {
+  const page = event.data && event.data.takeOver;
+  if (page && PRECACHE.some((p) => new URL(p, self.registration.scope).href === page)) self.skipWaiting();
 });
 
 self.addEventListener('activate', (event) => {
