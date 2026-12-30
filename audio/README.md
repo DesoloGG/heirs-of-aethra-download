@@ -4,16 +4,17 @@ Made with Suno on a paid (Pro) plan on 2026-12-15, so it can be used commerciall
 
 ## Music (`music/`)
 
-Two versions of each track. The owners will pick one of each by ear; until then, play version `a`.
+One version of each: Kawika picked them by ear on 30 December 2026 (#2623). **Era 1's town plays three pieces in turn** (#2621): town_a, town_b, then Round the Fire.
 
 | Files | Where it plays | Length |
 | --- | --- | --- |
 | town_a, town_b | Town view (main theme, "Emberreach") | 2:00, 2:08 |
-| gathering_a, gathering_b | Gathering and crafting scenes ("Golden Memories") | 2:57, 3:03 |
-| combat_a, combat_b | Combat memories ("Thornwood") | 1:53, 1:30 |
-| rift_a, rift_b | Dungeon rifts ("Echoes Before the Ashfall") | 3:03, 2:38 |
-| boss_a, boss_b | Every boss fight that has no theme of its own: Vesk, the Mire Mother, the Barrow King ("Boss of the Old World") | 2:50, 3:04 |
-| raid_grubnash_a, raid_grubnash_b | Warchief Grubnash's own theme, for the Warchief's Vault raid ("The Warchief's Vault"). Each era's big villain gets a unique theme like this. | 2:02, 1:44 |
+| era1_town_round_the_fire_music | Town view in Era 1, after the other two ("Round the Fire"). Written note by note by an AI and played with FluidR3 GM, not made with Suno | 1:58 |
+| gathering_a | Gathering and crafting scenes ("Golden Memories") | 3:03 |
+| combat_a | Combat memories ("Thornwood") | 1:30 |
+| rift_a | Dungeon rifts ("Echoes Before the Ashfall") | 2:38 |
+| boss_a | Every boss fight that has no theme of its own: Vesk, the Mire Mother, the Barrow King ("Boss of the Old World") | 3:04 |
+| raid_grubnash_a | Warchief Grubnash's own theme, for the Warchief's Vault raid ("The Warchief's Vault"). Each era's big villain gets a unique theme like this. | 1:44 |
 
 ## Stingers (`sfx/`)
 
@@ -36,6 +37,18 @@ Made by AI: in the owner's ChatGPT with its sound generation, on 24 December 202
 | burst_*, bloom_* | Your Burst, by weapon; burst_full goes under a full 10 |
 | call_tank, _healer, _artisan, _ranged, _melee | Your ancestors: new mixes, over the FluidR3 ones |
 
+## Story sounds (`sfx/`), Chapter 5 (#2625)
+
+Written note by note by an AI and played with FluidR3 GM. The song's tune is in all of them. Each is named by its quest's moment in `data/quests.json` (`hears`): a loop is an .ogg, the rest are .mp3.
+
+| File | When | Length |
+| --- | --- | --- |
+| era1_story_drums_far_loop | 5.1, out in the fields | loops, 0:15 |
+| era1_story_goblin_sings | 5.2, the one singing | 0:20 |
+| era1_story_horn_answered | 5.3, the horn | 0:22 |
+| era1_story_stone_sings_loop | 5.3, holding the stone | loops, 0:12 |
+| era1_story_drums_stop | 5.3, getting home | 0:14 |
+
 ## Voices (`sfx/`), for 0.20.3 (#1971, #1984, #1989)
 
 Made by AI: with Kokoro (hexgrad, Apache License 2.0), mixed by LoreMaster. Masters: `design/ancestors/ae-mor-ae/`.
@@ -53,6 +66,7 @@ Made with Suno on the same paid (Pro) plan on 2026-12-16. One version of each, s
 | File | Where it plays | Length |
 | --- | --- | --- |
 | music/town_era2_a | Town view once the world is in Era 2 ("Bronze Bell Village") | 1:40 |
+| music/era2_town_round_the_fire_music | Era 2's town, in turn with the one above (#2627). The song on its bells. Written note by note by an AI and played with FluidR3 GM, not made with Suno | 1:47 |
 | music/gathering_era2_a | Gathering and crafting scenes in Era 2 places: mines, forge, fields, kiln ("Forge and Field") | 1:49 |
 | music/combat_deepgrave_a | Combat in the Deepgrave Caves, milestone 2.2 ("Deepgrave") | 2:13 |
 | music/raid_cantor_vane_a | Cantor Ilsabet Vane's raid theme, the Choirloft, milestone 2.3 ("The Cantor's Song") | 2:31 |
