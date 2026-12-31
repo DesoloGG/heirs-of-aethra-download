@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>This test page is closed</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 12px; padding: 24px; box-sizing: border-box; background: #14110f; color: #f1e6d2; font: 18px/1.5 Georgia, serif; text-align: center; }
+    h1 { margin: 0; font-size: 26px; color: #e6b553; }
+    p { margin: 0; }
+    a, button { color: #e6b553; font: inherit; }
+    button { margin: 4px; padding: 6px 14px; background: #241d18; border: 1px solid #6b5330; border-radius: 6px; cursor: pointer; }
+  </style>
+  <h1>This test page is closed</h1>
+  <p><a href="../">Play the demo</a></p>
+  <div id="saves" hidden><p>Your saves from this page are still in this browser. Download any you want to keep:</p></div>
+  <script>
+    const PTR = 'heirs-of-aethra-ptr';
+    // The copy of the game this browser kept goes. The saves stay.
+    navigator.serviceWorker?.getRegistration('./').then((r) => r && new URL(r.scope).pathname.endsWith('/next/') && r.unregister());
+    self.caches?.keys().then((all) => all.filter((k) => k.startsWith(PTR + '-')).forEach((k) => caches.delete(k)));
+
+    const open = indexedDB.open(PTR);
+    open.onupgradeneeded = () => open.transaction.abort(); // nobody played here: leave nothing behind
+    open.onsuccess = () => {
+      if (!open.result.objectStoreNames.contains('files')) return;
+      const files = open.result.transaction('files').objectStore('files');
+      files.openCursor().onsuccess = (e) => {
+        const at = e.target.result;
+        if (!at) return;
+        const id = /^(?:files\/([^/]+)\/)?save\.json$/.exec(at.key);
+        if (id && typeof at.value === 'string') offer(at.value, id[1] ?? 'save');
+        at.continue();
+      };
+    };
+    function offer(text, id) {
+      let name = id;
+      try {
+        const { character: c } = JSON.parse(text);
+        name = [c.name, c.familyName].filter(Boolean).join(' ') || id;
+      } catch {
+        // unreadable: it's still theirs
+      }
+      const b = document.createElement('button');
+      b.textContent = name;
+      b.onclick = () => {
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+        a.download = `heirs-of-aethra-${name}-${id}.json`.replace(/[^\w.-]+/g, '-');
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+      };
+      document.getElementById('saves').append(b);
+      document.getElementById('saves').hidden = false;
+    }
+  </script>
+</html>
